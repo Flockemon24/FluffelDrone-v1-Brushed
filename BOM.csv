@@ -1,4 +1,4 @@
-Part,Type,Quantity,Unit price (EUR),Line total (EUR),Link,Vendor,Funding,Notes
+Part,Type,Quantity,Unit,Total,Link,Vendor,Funding,Notes
 CL10A106KP8NNNC,Part,1,0.28,0.28,https://www.mouser.de/de/ProductDetail/Samsung-Electro-Mechanics/CL10A106KP8NNND?qs=eanFghet1JP8FiZY0pnzgQ%3D%3D,Mouser,Grant,
 CL10A226MQ8NRNC,Part,2,0.38,0.76,https://www.mouser.de/de/ProductDetail/Samsung-Electro-Mechanics/CL31A107MQHNNNE?qs=v327UlYrT951En0U6aCdRg%3D%3D,Mouser,Grant,
 CL31A107MQHNNNE,Part,1,1.25,1.25,https://www.mouser.de/de/ProductDetail/Samsung-Electro-Mechanics/CL31A107MQHNNNE?qs=v327UlYrT951En0U6aCdRg%3D%3D,Mouser,Grant,
