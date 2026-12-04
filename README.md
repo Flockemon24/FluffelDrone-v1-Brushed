@@ -4,7 +4,8 @@
 ![Fusion](https://halflife.hackclub-assets.com/hackclub-half-life/sessions/4fbHVD2HJmUknZX98YuazYMMhIgWKpgb/088c2f7abf212ee6e46e57684c220eedd7e68d5faa39fe857cf0ac2349648325.png)
 
 FluffelDrone is part of the project **FluffelBot**. The goal is to build a small, low-cost drone that can be controlled over Wi-Fi (MQTT).
-Thank you very much **AISLER** to sponsor the project. 
+
+Thank you very much **AISLER** for sponsoring the project. 
 
 ## What is **FluffelDrone** and why did I made it
 FluffelDrone is a small, 3d-printed and low-cost drone. It has four motors and is controlled by an ESP32-CAM. You can control it over Wi-Fi with MQTT and there will be a camera livestream.
