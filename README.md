@@ -5,7 +5,7 @@
 
 FluffelDrone is part of the project **FluffelBot**. The goal is to build a small, low-cost drone that can be controlled over Wi-Fi (MQTT).
 
-Thank you very much **AISLER** for sponsoring the FluffelDrone and **DEVSAIO.lol** (https://devsaio.lol) for sponsoring the FluffelAI to control it. 
+Thank you very much **AISLER** for sponsoring the FluffelDrone and [**DEVSAIO.lol**](https://devsaio.lol) for sponsoring the FluffelAI to control it. 
 
 ## What is **FluffelDrone** and why did I made it
 FluffelDrone is a small, 3d-printed and low-cost drone. It has four motors and is controlled by an ESP32-CAM. You can control it over Wi-Fi with MQTT and there will be a camera livestream.
@@ -31,8 +31,8 @@ Please see ```BOM.csv``` for exakt prices and links!
 <img width="280" height="301" alt="Screenshot 2026-11-26 142606" src="https://github.com/user-attachments/assets/36ddafca-bcd7-4735-a8a8-a2233da52d75" />
 
 ## Sponsoring
-Sponsored by ![DEVSAIO](https://devsaio.lol)
-Sponsored by ![AISLER](https://aisler.net)
+Sponsored by [DEVSAIO](https://devsaio.lol)
+Sponsored by [AISLER](https://aisler.net)
 
 ## License
 This project is open-source. Feel free to clone, modify, and build your own FluffelDrone!
